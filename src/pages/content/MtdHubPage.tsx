@@ -86,8 +86,8 @@ export function MtdHubPage() {
 
       <h2>Can I keep my spreadsheet?</h2>
       <p>
-        You can, as long as it's connected to HMRC through compatible software
-        (often called bridging software). Retyping figures by hand into
+        You can, as long as it's connected to HMRC through software that HMRC
+        recognises (often called bridging software). Retyping figures by hand into
         another program doesn't meet the rules. If you'd rather leave the
         spreadsheet behind, Ledgeraa imports Excel and CSV files on Standard and Unlimited.{" "}
         <a href="/switch-from-spreadsheets">Here's how switching works</a>.
@@ -100,8 +100,9 @@ export function MtdHubPage() {
         <li>
           Coming soon: quarterly updates and your tax return, guided in-app,
           with a running tax estimate and reminders before every deadline.
-          Ledgeraa is pending inclusion on HMRC's list of recognised MTD
-          software, and submissions switch on once recognition is complete.
+          Ledgeraa is not HMRC recognised yet. It's pending inclusion on HMRC's
+          list of recognised MTD software, and submissions switch on once
+          recognition is complete.
         </li>
       </ul>
       <p>

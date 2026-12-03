@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { ArrowRight } from "lucide-react";
-import { Nav, Footer } from "@ds/patterns";
+import { Nav, Footer, RecognitionNotice } from "@ds/patterns";
 import {
   Container,
   Section,
@@ -26,8 +26,8 @@ export function ContentLayout({
   children,
   related,
   updated = "2 November 2026",
-  ctaHeading = "Get your books ready for Making Tax Digital.",
-  ctaBody = "Start free with unlimited invoices. Standard is £4.99 a month, with MTD submissions coming soon.",
+  ctaHeading = "Keep your books in one place, in plain English.",
+  ctaBody = "Start free with unlimited invoices. Standard is £4.99 a month. MTD submissions are coming soon, once HMRC recognises Ledgeraa.",
 }: {
   path: string;
   eyebrow: string;
@@ -60,6 +60,7 @@ export function ContentLayout({
 
         <Section background="white" spacing="base">
           <Container width="narrow">
+            <RecognitionNotice className="mb-10" />
             <Prose>{children}</Prose>
 
             {related && related.length > 0 && (
