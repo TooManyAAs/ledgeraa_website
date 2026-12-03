@@ -1,6 +1,6 @@
 import { Landmark, UserCheck, Info, ExternalLink } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
-import { Nav, Footer } from "@ds/patterns";
+import { Nav, Footer, RecognitionNotice } from "@ds/patterns";
 import {
   Container,
   Section,
@@ -41,8 +41,8 @@ const RESOURCES: {
 
 const DISCLAIMERS = [
   "Ledgeraa is a bookkeeping tool. We do not provide financial or accounting advice.",
-  "You are responsible for every number you add and submit in the app, and for its accuracy.",
-  "In-app tax estimates are an educated guess and may not reflect your actual figure. The only number to rely on is the one HMRC gives you after you submit.",
+  "You are responsible for every number you add in the app, and for its accuracy.",
+  "Tax estimates are coming soon with Making Tax Digital. They will be an educated guess and may not reflect your actual figure. The only number to rely on is the one HMRC gives you.",
 ];
 
 export function SupportPage() {
@@ -68,6 +68,7 @@ export function SupportPage() {
                 className="mx-auto mt-10 max-w-[240px] md:max-w-[280px]"
               />
             </div>
+            <RecognitionNotice className="mt-10" />
           </Container>
         </Section>
 

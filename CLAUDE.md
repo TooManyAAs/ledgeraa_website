@@ -5,7 +5,7 @@ The public marketing site at **ledgeraa.com** (www.ledgeraa.com redirects to it)
 The project-wide rules in `../CLAUDE.md` apply here too (KISS, minimal comments, security first).
 
 ## Stack
-- Vite 7 + React 19 + TypeScript, React Router 7 (client-side routing).
+- Vite 8 + React 19 + TypeScript, React Router 7 (client-side routing).
 - Tailwind CSS v4 via `@tailwindcss/vite`. Design tokens live in `src/globals.css` and mirror the app's.
 - Inter is self-hosted (`@fontsource-variable/inter`). Don't add third-party requests (fonts, analytics, embeds) without updating the privacy and cookie policies and the CSP below.
 - `lucide-react` for icons. Playwright for the smoke test.
@@ -42,6 +42,7 @@ npm run test:e2e   # needs a build first; first run: npx playwright install chro
 - **New route:** add it in `App.tsx` and in `src/config/seo-pages.json`. Without the JSON entry, the build writes no HTML file for it. It still renders via the SPA fallback, but crawlers get the home page's title, description and canonical URL.
 - **Plan copy** (`PLANS` and `COMPARE_ROWS` in `src/config/site.ts`) must match the app: `ledgeraa_frontend_1/src/pages/onboarding/copy.ts` and `src/lib/plan/entitlements.ts`.
 - **MTD is "coming soon"** while `MTD_ENABLED` is off in the app. Any claim that Ledgeraa submits, connects or files to HMRC (including VAT returns, tax estimates and deadline reminders) must say so. Factual MTD guidance (thresholds, deadlines, GOV.UK links) is fine.
+- **HMRC recognition (HMRC requirement):** Ledgeraa is not HMRC recognised yet. The only word for its status is "recognised", no hyphen: never "approved", "accredited", "certified", "endorsed", "compatible", "compliant" or "MTD-ready". Every page whose content mentions MTD or HMRC shows `RecognitionNotice` (`ds/patterns/RecognitionNotice.tsx`) exactly once, near the top or in the MTD section, so it's visible without being spammy; its copy lives only in that component. Images or mocks that show MTD must be labelled "Coming soon" with the line "This is a mock, in-app experience may differ". The e2e smoke test enforces the notice count and the banned words on every route.
 - Legal text lives in `src/content/legal/*.md`; edit the Markdown, not the components.
 
 ## CI (GitHub Actions)

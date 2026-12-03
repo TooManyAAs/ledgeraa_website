@@ -14,7 +14,7 @@ These Partner Terms are made between Ledgeraa LTD, a company registered in Engla
 
 **"Client Data"** means the Customer Data held in a Client's Account, including any personal data contained in it.
 
-**"DPA"** means Ledgeraa's Data Processing Agreement, published at ledgeraa.com/dpa.
+**"DPA"** means Ledgeraa's Data Processing Agreement, published at ledgeraa.com/data-processing.
 
 **"Partner Account"** means the account through which you and your Partner Personnel access the Service as a Partner.
 

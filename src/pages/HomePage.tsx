@@ -1,6 +1,5 @@
 import {
   ArrowRight,
-  ShieldCheck,
   FileCheck2,
   ScanLine,
   Send,
@@ -18,6 +17,7 @@ import {
   PricingPlans,
   FaqAccordion,
   DemoMedia,
+  RecognitionNotice,
 } from "@ds/patterns";
 import type { FaqEntry } from "@ds/patterns";
 import {
@@ -51,10 +51,10 @@ const faqs: FaqEntry[] = [
     ),
   },
   {
-    question: "Is Ledgeraa HMRC-recognised (or 'HMRC-approved')?",
+    question: "Is Ledgeraa HMRC recognised?",
     answer: (
       <>
-        We're in the process of getting there. Ledgeraa is pending inclusion on
+        Not yet. We're in the process of getting there. Ledgeraa is pending inclusion on
         HMRC's list of recognised Making Tax Digital software. HMRC recognises
         software; it doesn't endorse or recommend any one product, so
         "recognised" means exactly that. Until then, Ledgeraa can't send
@@ -67,8 +67,8 @@ const faqs: FaqEntry[] = [
     answer: (
       <>
         Not yet. MTD submissions are coming soon, once HMRC recognises
-        Ledgeraa. Until then you can keep your records in Ledgeraa, ready for
-        when they switch on.
+        Ledgeraa. Until then, you can still use Ledgeraa for all your
+        bookkeeping needs, and we'll notify you as soon as we enable MTD.
       </>
     ),
   },
@@ -98,7 +98,7 @@ const faqs: FaqEntry[] = [
         Most likely, yes. We've done our best to strip out the accountant-speak,
         and every field has a plain-English note telling you what it needs and
         where to find it. If something's ever fiddly, we walk you through it. You
-        don't need to know a single tax term to get your return done.
+        don't need to know a single tax term to keep your books.
       </>
     ),
   },
@@ -172,20 +172,33 @@ export function HomePage() {
           <FeatureSplit
             eyebrow="Making Tax Digital: coming soon"
             heading="Making Tax Digital for sole traders, guided step by step (coming soon)"
-            lede="Making Tax Digital is here, and it can feel daunting. We're building MTD submissions into Ledgeraa and waiting on HMRC recognition before we switch them on. Once they're live, your updates will go straight to HMRC from the records you already keep here. No spreadsheets, no portals, no late-night panic."
+            lede="Making Tax Digital is here, and it can feel daunting. Ledgeraa is not HMRC recognised yet, so MTD submissions aren't available today. We're building them now, and once HMRC recognises Ledgeraa, your updates will go to HMRC from the records you already keep here. No spreadsheets, no portals, no late-night panic."
             bullets={[
-              "HMRC recognition coming soon. Your numbers will never go to a third party",
               "Quarterly and yearly updates, fully guided in-app (coming soon)",
               "Deadline reminders before every update (coming soon)",
+              "Your numbers will never go to a third party",
             ]}
             visual={
-              <PhoneFrame>
-                <ScreenMock />
-              </PhoneFrame>
+              <figure className="flex flex-col items-center gap-4">
+                <span className="inline-flex items-center rounded-full bg-[var(--color-primary-700)] px-3 py-1 text-[12px] font-bold uppercase tracking-[0.05em] text-white">
+                  Coming soon
+                </span>
+                <PhoneFrame>
+                  <ScreenMock />
+                </PhoneFrame>
+                <figcaption className="text-center text-[13px] text-[var(--color-ink-muted)]">
+                  This is a mock, in-app experience may differ.
+                </figcaption>
+              </figure>
             }
             orientation="right"
             background="canvas"
           />
+          <Section background="canvas" spacing="none" className="pb-12">
+            <Container>
+              <RecognitionNotice className="mx-auto max-w-[44rem]" />
+            </Container>
+          </Section>
           </div>
           <FeatureSplit
             eyebrow="Invoices & PDFs"
@@ -375,7 +388,6 @@ function Hero() {
   );
 }
 
-// Wording rule: "HMRC-recognised", never "approved" or "endorsed".
 function TrustStrip() {
   const rowOne = [
     { icon: ScanLine, label: "Scan receipts" },
@@ -383,7 +395,6 @@ function TrustStrip() {
     { icon: LineChart, label: "Track income and expenses" },
   ];
   const rowTwo = [
-    { icon: ShieldCheck, label: "HMRC recognition coming soon" },
     { icon: FileCheck2, label: "Making Tax Digital coming soon" },
     { icon: MessageCircle, label: "Your data stays in the EU" },
   ];

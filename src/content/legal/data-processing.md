@@ -1,6 +1,6 @@
 **Version 1.0 · Effective 1 November 2026**
 
-This Data Processing Agreement (the **"DPA"**) forms part of the agreement between you and Ledgeraa LTD (**"Ledgeraa"**) under the [Ledgeraa Terms and Conditions](https://www.ledgeraa.com/terms) (the **"Terms"**). It applies where Ledgeraa processes Customer Personal Data on your behalf in providing the Service, and sets out the terms required by Article 28(3) of the UK GDPR. You accept this DPA by accepting the Terms, and no separate signature is required.
+This Data Processing Agreement (the **"DPA"**) forms part of the agreement between you and Ledgeraa LTD (**"Ledgeraa"**) under the [Ledgeraa Terms and Conditions](/terms) (the **"Terms"**). It applies where Ledgeraa processes Customer Personal Data on your behalf in providing the Service, and sets out the terms required by Article 28(3) of the UK GDPR. You accept this DPA by accepting the Terms, and no separate signature is required.
 
 ## 1. Definitions and interpretation
 
@@ -20,7 +20,7 @@ This Data Processing Agreement (the **"DPA"**) forms part of the agreement betwe
 
 **"Sub-processor"** means any third party engaged by Ledgeraa to process Customer Personal Data.
 
-**"Sub-processors Page"** means the page published at ledgeraa.com/subprocessors.
+**"Sub-processors Page"** means the page published at ledgeraa.com/sub-processors.
 
 **"UK GDPR"** has the meaning given in section 3(10) of the Data Protection Act 2018.
 
@@ -42,7 +42,7 @@ This Data Processing Agreement (the **"DPA"**) forms part of the agreement betwe
 
 (d) your instructions to Ledgeraa comply with Data Protection Law.
 
-2.3 Ledgeraa's processing of personal data relating to you as a user of the Service is governed by the [Privacy Policy](https://www.ledgeraa.com/privacy), not by this DPA.
+2.3 Ledgeraa's processing of personal data relating to you as a user of the Service is governed by the [Privacy Policy](/privacy), not by this DPA.
 
 2.4 **Submissions and payments.**
 
@@ -165,7 +165,7 @@ Ledgeraa acquires no rights in Customer Personal Data other than those granted i
 
 ## 4. Sub-processors
 
-4.1 **General authorisation.** You give Ledgeraa general written authorisation to engage Sub-processors. The current Sub-processors are listed on the [Sub-processors Page](https://www.ledgeraa.com/subprocessors).
+4.1 **General authorisation.** You give Ledgeraa general written authorisation to engage Sub-processors. The current Sub-processors are listed on the [Sub-processors Page](/sub-processors).
 
 4.2 **Notice of changes.** Ledgeraa shall give you not less than 30 days' notice before it engages a new Sub-processor, replaces a Sub-processor, or materially changes the location in which a Sub-processor processes Customer Personal Data. It shall give notice by updating the Sub-processors Page and by email or notice within the Service, in accordance with clause 22.1 of the Terms.
 
@@ -239,4 +239,4 @@ Ledgeraa acquires no rights in Customer Personal Data other than those granted i
 - **Logging.** Access to production systems and administrative actions are logged. Logs are reviewed in response to alerts and periodically.
 - **Incident response.** Ledgeraa maintains a documented incident-response procedure. It includes notifying affected customers in accordance with clause 3.6 and, where required, notifying HMRC under HMRC's terms of use for software developers.
 - **Supplier management.** Sub-processors are selected with regard to their security standards and are bound in accordance with clause 4.4.
-- **Vulnerability disclosure.** A responsible-disclosure procedure is published at [ledgeraa.com/security](https://www.ledgeraa.com/security).
+- **Vulnerability disclosure.** A responsible-disclosure procedure is published at [ledgeraa.com/security](/security).

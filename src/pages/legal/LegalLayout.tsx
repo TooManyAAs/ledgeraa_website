@@ -1,4 +1,4 @@
-import { Nav, Footer, Markdown } from "@ds/patterns";
+import { Nav, Footer, Markdown, RecognitionNotice } from "@ds/patterns";
 import { Container, Section, Eyebrow, Heading, Prose } from "@ds/primitives";
 import { Seo } from "@/Seo";
 import { LEGAL_PAGES, type LegalPage } from "./legalPages";
@@ -24,6 +24,7 @@ export function LegalLayout({ page }: { page: LegalPage }) {
 
         <Section background="white" spacing="base">
           <Container width="narrow">
+            <RecognitionNotice className="mb-10" />
             <Prose>
               <Markdown source={source} />
             </Prose>

@@ -17,7 +17,7 @@ type Competitor = {
 const LEDGERAA = {
   price: "Free; Standard £4.99 a month; Unlimited £7.99 a month",
   free: "Yes: unlimited invoices and manual expenses (no MTD)",
-  mtd: "Coming soon, on Standard and Unlimited (HMRC recognition pending)",
+  mtd: "Not HMRC recognised yet. Coming soon, on Standard and Unlimited",
   vat: "VAT returns coming soon, on Unlimited",
   bank: "Coming soon",
   receipts: "Standard: up to 2 scans per expense. Unlimited: up to 20",
@@ -31,12 +31,12 @@ const COMPETITORS: Record<string, Competitor> = {
       "Sage is one of the UK's oldest accounting brands, and Sage Sole Trader is its app for self-employed people who aren't VAT-registered.",
     price: "Free plan; Sole Trader plan £7 a month (excl. VAT) after 3 months free",
     free: "Yes, for non-VAT-registered sole traders",
-    mtd: "HMRC-recognised",
+    mtd: "HMRC recognised",
     vat: "Not on Sole Trader plans; Sage points VAT-registered users to Sage Accounting",
     bank: "Yes (Finder reports the free plan connects to one bank account)",
     receipts: "Yes",
     stronger: [
-      "It's HMRC-recognised today, and its free plan includes MTD submissions.",
+      "It's HMRC recognised today, and its free plan includes MTD submissions.",
       "Bank feeds are available now.",
       "CIS features are included in the £7 plan from April 2026, which matters for construction subcontractors.",
     ],
@@ -52,12 +52,12 @@ const COMPETITORS: Record<string, Competitor> = {
       "Clear Books is UK accounting software that has run since 2008, with a free Making Tax Digital plan for sole traders and landlords.",
     price: "Free MTD plan; paid plans from £5 a month",
     free: "Yes: MTD quarterly updates, no transaction limits, CIS included",
-    mtd: "HMRC-recognised",
+    mtd: "HMRC recognised",
     vat: "Paid plans",
     bank: "Check Clear Books' site",
     receipts: "Check Clear Books' site",
     stronger: [
-      "It's HMRC-recognised today, and MTD quarterly updates are free.",
+      "It's HMRC recognised today, and MTD quarterly updates are free.",
       "CIS support is included on the free plan.",
       "It has covered VAT-registered businesses for years, from £5 a month.",
     ],
@@ -72,18 +72,18 @@ const COMPETITORS: Record<string, Competitor> = {
       "FreeAgent is full accounting software for freelancers and small businesses, and comes free with some UK business bank accounts.",
     price: "Free with a NatWest, RBS, Ulster Bank or Mettle account; otherwise from about £19 a month for sole traders",
     free: "Only through those bank accounts",
-    mtd: "HMRC-recognised: quarterly updates and final declaration",
+    mtd: "HMRC recognised: quarterly updates and final declaration",
     vat: "Yes",
     bank: "Yes, through Open Banking",
     receipts: "Check FreeAgent's site",
     stronger: [
-      "It's HMRC-recognised today and files the full tax return.",
+      "It's HMRC recognised today and files the full tax return.",
       "Bank feeds and automatic categorising are available now.",
       "If you already bank with NatWest, RBS, Ulster Bank or Mettle, it can cost you nothing.",
     ],
     sources: [
       { label: "Finder: best MTD software for sole traders", href: "https://www.finder.com/uk/business-banking/making-tax-digital/best-making-tax-digital-software-for-sole-traders" },
-      { label: "MTD.digital: HMRC-recognised MTD software list", href: "https://mtd.digital/mtd-income-tax/hmrc-recognised-mtd-software-list/" },
+      { label: "MTD.digital: HMRC recognised MTD software list", href: "https://mtd.digital/mtd-income-tax/hmrc-recognised-mtd-software-list/" },
     ],
   },
   coconut: {
@@ -93,12 +93,12 @@ const COMPETITORS: Record<string, Competitor> = {
       "Coconut is a tax and bookkeeping app built for sole traders and landlords, with a running Income Tax and National Insurance estimate.",
     price: "14-day free trial; see Coconut's pricing page for plan prices",
     free: "Free for 2 years for eligible new Zempler bank users",
-    mtd: "HMRC-recognised",
+    mtd: "HMRC recognised",
     vat: "Check Coconut's site",
     bank: "Yes, through Open Banking",
     receipts: "Yes",
     stronger: [
-      "It's HMRC-recognised today.",
+      "It's HMRC recognised today.",
       "Bank connections are available now.",
       "It offers bridging software if you want to keep your spreadsheet.",
     ],
@@ -156,7 +156,7 @@ export function ComparePage({ slug }: { slug: string }) {
 
       <h2>Which should you choose?</h2>
       <p>
-        If you need to send MTD updates through HMRC-recognised software right
+        If you need to send MTD updates through software HMRC recognises right
         now, or you need bank feeds today, {c.name} is the safer choice:
         Ledgeraa's MTD submissions are coming soon, once HMRC recognition is
         complete. If you want the simplest,

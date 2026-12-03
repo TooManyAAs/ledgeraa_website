@@ -16,8 +16,8 @@ export function SwitchFromSpreadsheetsPage() {
     >
       <h2>Do spreadsheets still work under Making Tax Digital?</h2>
       <p>
-        Only if they're connected to HMRC through compatible software, often
-        called bridging software. Copying figures by hand from a spreadsheet
+        Only if they're connected to HMRC through software that HMRC
+        recognises, often called bridging software. Copying figures by hand from a spreadsheet
         into another program doesn't meet the rules: the data has to move
         digitally. HMRC lists both kinds of product in its{" "}
         <a href={GOV.findSoftware}>software finder</a>.

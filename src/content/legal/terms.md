@@ -24,7 +24,7 @@
 - **"Consumer"** means an individual acting for purposes that are wholly or mainly outside that individual's trade, business, craft or profession.
 - **"Customer Data"** means all data, information and documents that you input into, upload to, import into or generate using the Service.
 - **"Customer Personal Data"** has the meaning given in the DPA.
-- **"DPA"** means Ledgeraa's Data Processing Agreement, published at ledgeraa.com/dpa.
+- **"DPA"** means Ledgeraa's Data Processing Agreement, published at ledgeraa.com/data-processing.
 - **"Error"** means any defect, bug, inaccuracy or omission in the Service, including in any figure, calculation, categorisation, report, invoice, reminder or Submission that the Service generates or displays.
 - **"Fees"** means the fees payable for a Paid Plan.
 - **"Force Majeure Event"** has the meaning given in clause 22.6.
@@ -490,7 +490,7 @@ Suspension may take immediate effect where reasonably necessary. Where lawful an
 - Stripe, for payments; and
 - Microsoft Azure, for receipt scanning.
 
-[Stripe's terms](https://stripe.com/gb/legal) apply to payments you make. The Third-Party Services that process personal data are listed at ledgeraa.com/subprocessors.
+[Stripe's terms](https://stripe.com/gb/legal) apply to payments you make. The Third-Party Services that process personal data are listed at ledgeraa.com/sub-processors.
 
 18.2 Ledgeraa does not control, and is not responsible for, the acts, omissions, availability or terms of any Third-Party Service. Ledgeraa may replace the provider of any Third-Party Service, subject to any notice required under the DPA.
 

@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { ShieldCheck, ExternalLink } from "lucide-react";
+import { ExternalLink } from "lucide-react";
 import { Logo } from "./Logo";
 import { cn } from "@ds/cn";
 import {
@@ -8,6 +8,7 @@ import {
   HELLO_EMAIL,
   HMRC_SELF_ASSESSMENT_URL,
   FIND_ACCOUNTANT_URL,
+  GOV,
 } from "@/config/site";
 import { LEGAL_PAGES } from "@/pages/legal/legalPages";
 
@@ -24,6 +25,7 @@ const HELP_LINKS = [
   { href: "/making-tax-digital/do-i-need-it", label: "Do I need MTD?" },
   { href: "/making-tax-digital/deadlines", label: "MTD deadlines" },
   { href: HMRC_SELF_ASSESSMENT_URL, label: "Understanding tax returns", ext: true },
+  { href: GOV.findSoftware, label: "HMRC's list of recognised software", ext: true },
   { href: FIND_ACCOUNTANT_URL, label: "Find a chartered accountant", ext: true },
 ];
 
@@ -85,13 +87,6 @@ export function Footer() {
               it can be, so you can get on with your work. Free to start, paid
               plans from £4.99/mo.
             </p>
-            <div className="mt-5 inline-flex items-center gap-2 rounded-lg bg-white px-3 py-2 text-[13px] font-medium text-[var(--color-neutral-700)] ring-1 ring-[var(--color-neutral-200)]">
-              <ShieldCheck
-                className="h-4 w-4 text-[var(--color-accent)]"
-                aria-hidden
-              />
-              Making Tax Digital: coming soon
-            </div>
             <p className="mt-5 text-[13px] text-[var(--color-neutral-500)]">
               Built and run by two founders ·{" "}
               <a
@@ -151,10 +146,10 @@ export function Footer() {
         <p className="mt-12 max-w-[70em] text-[13px] leading-relaxed text-[var(--color-neutral-500)]">
           Ledgeraa is a bookkeeping app, and only that. It is not an accountancy
           or financial-advice service, and nothing here or in the app is
-          financial, tax, or accountancy advice. The figures you enter and
-          submit are your responsibility, and we cannot guarantee their
-          accuracy. Any tax estimate in the app is a guide only, so always rely
-          on the figure HMRC confirms after you submit. For advice about your
+          financial, tax, or accountancy advice. The figures you enter are your
+          responsibility, and we cannot guarantee their accuracy. Tax estimates
+          are coming soon with Making Tax Digital. They will be a guide only, so
+          always rely on the figure HMRC gives you. For advice about your
           own situation, speak to a qualified accountant. All images and videos
           on this site are for demonstrative purposes only, and your experience
           may differ.
