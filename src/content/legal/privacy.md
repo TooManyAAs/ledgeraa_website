@@ -2,7 +2,7 @@
 
 This Privacy Policy explains how Ledgeraa LTD (**"Ledgeraa"**, **"we"**, **"us"** or **"our"**) collects and uses personal data. It covers the Ledgeraa website at ledgeraa.com and the Ledgeraa application (together, the **"Service"**), and sets out your rights under data protection law. In this Privacy Policy:
 
-- **"Terms"** means our [Terms and Conditions](https://www.ledgeraa.com/terms);
+- **"Terms"** means our [Terms and Conditions](/terms);
 - **"Customer Data"** means the records you store in the Service; and
 - other capitalised terms have the meanings given in the Terms.
 
@@ -41,7 +41,7 @@ Where we have no contract with such an individual, we rely on our legitimate int
 
 2.3 **Personal data about your clients and others.** You may store information in the Service about other individuals, such as your clients, suppliers or invoice recipients.
 
-(a) For that information, you are the controller and we act as your processor, under our [Data Processing Agreement](https://www.ledgeraa.com/dpa).
+(a) For that information, you are the controller and we act as your processor, under our [Data Processing Agreement](/data-processing).
 
 (b) We apply the same security measures to that information as to your own personal data. You are responsible for ensuring that you are entitled to store it in the Service.
 
@@ -136,7 +136,7 @@ Where we have no contract with such an individual, we rely on our legitimate int
 
 (a) **HMRC.** When you connect the Service and make Submissions, we send HMRC your Submissions, the identifiers they require and fraud-prevention information. HMRC processes this information as a controller under its own privacy notice.
 
-(b) **Our service providers.** These providers host, operate and support the Service on our behalf and may process personal data only on our instructions. They are listed on our [Sub-processors](https://www.ledgeraa.com/subprocessors) page:
+(b) **Our service providers.** These providers host, operate and support the Service on our behalf and may process personal data only on our instructions. They are listed on our [Sub-processors](/sub-processors) page:
 
 - Supabase: database, authentication and file storage;
 - Microsoft: receipt scanning;
@@ -213,7 +213,7 @@ Where we have no contract with such an individual, we rely on our legitimate int
 
 9.2 **Breach notification.** Unless a personal data breach is unlikely to result in a risk to individuals, we shall notify the ICO without undue delay and, where feasible, within 72 hours of becoming aware of it. Where a breach is likely to result in a high risk to you, we shall also inform you without undue delay.
 
-9.3 No method of transmission or storage is completely secure, and we cannot guarantee the security of personal data. Further information is available on our [Security](https://www.ledgeraa.com/security) page.
+9.3 No method of transmission or storage is completely secure, and we cannot guarantee the security of personal data. Further information is available on our [Security](/security) page.
 
 ## 10. Your rights
 
@@ -273,7 +273,7 @@ Where we have no contract with such an individual, we rely on our legitimate int
 
 13.2 The device identifier and the other fraud-prevention information read from your browser are stored and accessed without consent. This relies on the exemption in Schedule A1 to the Privacy and Electronic Communications (EC Directive) Regulations 2003 for storage or access whose sole purpose is to prevent or detect fraud in connection with the Service.
 
-13.3 Further information is set out in our [Cookie Policy](https://www.ledgeraa.com/cookies).
+13.3 Further information is set out in our [Cookie Policy](/cookies).
 
 ## 14. Changes to this Privacy Policy
 

@@ -90,6 +90,9 @@
   --color-error-50: #fef2f2;
 
   --color-info-50: #eff6ff;
+  --color-info-200: #bfdbfe;
+  --color-info-700: #1d4ed8;
+  --color-info-900: #1e3a8a;
 
   /* ---------- Surfaces ---------- [marketing-only surface names, app values] */
   --color-canvas: #faf8fc; /* app --background */

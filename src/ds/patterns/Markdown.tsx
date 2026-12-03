@@ -7,7 +7,7 @@ import { Fragment, type ReactNode } from "react";
  *
  * Blocks:  ## / ### headings, paragraphs, - and 1. lists, > blockquotes,
  *          GFM pipe tables, ``` fenced code.
- * Inline:  **bold**, *italic*, `code`, [text](url). Literal text (including
+ * Inline:  **bold**, *italic*, `code`, [text](url), bare emails and ledgeraa.com/… addresses. Literal text (including
  *          square-bracket placeholders) passes through untouched.
  *
  * ponytail: hand-rolled over adding react-markdown + remark-gfm for 8 static
@@ -162,9 +162,9 @@ function renderTable(lines: string[]): ReactNode {
 // Split on the inline tokens we support, innermost handled by recursion.
 function inline(text: string): ReactNode[] {
   const nodes: ReactNode[] = [];
-  // Order matters: links first, then code, then bold, then italic.
+  // Order matters: links first, then code, then bold, then italic, then emails, then our own addresses.
   const re =
-    /\[([^\]]+)\]\(([^)]+)\)|`([^`]+)`|\*\*([^*]+?)\*\*|\*([^*]+?)\*/g;
+    /\[([^\]]+)\]\(([^)]+)\)|`([^`]+)`|\*\*([^*]+?)\*\*|\*([^*]+?)\*|([\w.+-]+@[\w-]+(?:\.[\w-]+)+)|\bledgeraa\.com(\/[\w/-]*)/g;
   let last = 0;
   let m: RegExpExecArray | null;
   let key = 0;
@@ -183,9 +183,21 @@ function inline(text: string): ReactNode[] {
         </code>
       );
     } else if (m[4] !== undefined) {
-      nodes.push(<strong key={key++}>{m[4]}</strong>);
+      nodes.push(<strong key={key++}>{inline(m[4])}</strong>);
     } else if (m[5] !== undefined) {
-      nodes.push(<em key={key++}>{m[5]}</em>);
+      nodes.push(<em key={key++}>{inline(m[5])}</em>);
+    } else if (m[6] !== undefined) {
+      nodes.push(
+        <a key={key++} href={`mailto:${m[6]}`}>
+          {m[6]}
+        </a>
+      );
+    } else if (m[7] !== undefined) {
+      nodes.push(
+        <a key={key++} href={m[7]}>
+          {m[0]}
+        </a>
+      );
     }
     last = re.lastIndex;
   }

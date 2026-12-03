@@ -9,3 +9,4 @@ export { FaqAccordion } from "./FaqAccordion";
 export type { FaqEntry } from "./FaqAccordion";
 export { CtaBanner } from "./CtaBanner";
 export { Markdown } from "./Markdown";
+export { RecognitionNotice } from "./RecognitionNotice";

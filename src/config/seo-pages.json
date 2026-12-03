@@ -83,7 +83,7 @@
     {
       "path": "/switch-from-spreadsheets",
       "title": "Switch from Spreadsheets to Bookkeeping Software | Ledgeraa",
-      "description": "Moving from Excel or Google Sheets? Import your invoices, sales and expenses as CSV or Excel files on Standard and Unlimited, and get ready for Making Tax Digital.",
+      "description": "Moving from Excel or Google Sheets? Import your invoices, sales and expenses as CSV or Excel files on Standard and Unlimited. MTD submissions coming soon.",
       "changefreq": "monthly",
       "priority": "0.7"
     },
@@ -118,14 +118,14 @@
     {
       "path": "/for/taxi-drivers",
       "title": "Bookkeeping and MTD for Taxi Drivers | Ledgeraa",
-      "description": "Plain-English bookkeeping for self-employed taxi and private hire drivers: what to record, common expenses and getting ready for Making Tax Digital.",
+      "description": "Plain-English bookkeeping for self-employed taxi and private hire drivers: what to record, common expenses and what Making Tax Digital means for you.",
       "changefreq": "monthly",
       "priority": "0.6"
     },
     {
       "path": "/for/cleaners",
       "title": "Bookkeeping and MTD for Self-Employed Cleaners | Ledgeraa",
-      "description": "Plain-English bookkeeping for self-employed cleaners: invoicing clients, common expenses and getting ready for Making Tax Digital.",
+      "description": "Plain-English bookkeeping for self-employed cleaners: invoicing clients, common expenses and what Making Tax Digital means for you.",
       "changefreq": "monthly",
       "priority": "0.6"
     },
@@ -188,7 +188,7 @@
     {
       "path": "/security",
       "title": "Security | Ledgeraa",
-      "description": "How Ledgeraa protects your tax identifiers, financial records and HMRC connection, and how to report a vulnerability.",
+      "description": "How Ledgeraa protects your tax identifiers, financial records and, once available, your HMRC connection, and how to report a vulnerability.",
       "changefreq": "yearly",
       "priority": "0.3"
     },

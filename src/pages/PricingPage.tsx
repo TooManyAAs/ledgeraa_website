@@ -6,6 +6,7 @@ import {
   PricingPlans,
   PricingTable,
   FaqAccordion,
+  RecognitionNotice,
 } from "@ds/patterns";
 import type { FaqEntry } from "@ds/patterns";
 import {
@@ -63,8 +64,9 @@ const pricingFaqs: FaqEntry[] = [
     answer: (
       <>
         MTD submissions to HMRC are coming soon, on the Standard and Unlimited
-        plans with no add-on fees. They won't be part of the Free plan. We're
-        waiting on HMRC recognition before we switch them on.
+        plans with no add-on fees. They won't be part of the Free plan.
+        Ledgeraa is not HMRC recognised yet, and we'll switch them on once HMRC
+        recognises Ledgeraa.
       </>
     ),
   },
@@ -104,6 +106,7 @@ export function PricingPage() {
             <Heading level="display-lg" as="h1" className="text-center">
               Simple and honest pricing
             </Heading>
+            <RecognitionNotice className="mx-auto mt-8 max-w-[44rem]" />
 
             <div className="mt-12">
               <PricingPlans />
@@ -152,8 +155,8 @@ export function PricingPage() {
                 Start today.
               </Heading>
               <p className="mx-auto mt-5 max-w-[36em] text-[length:var(--text-lede)] leading-[var(--text-lede--line-height)] text-[var(--color-primary-200)] text-pretty">
-                Picture it: it's tax return day and you don't need to worry about
-                a thing. We want you to know exactly what you're paying, and
+                Picture it: your records are all in one place and you don't need
+                to worry about a thing. We want you to know exactly what you're paying, and
                 exactly what you get for your money.
               </p>
               <div className="mt-9 flex justify-center">
@@ -184,7 +187,7 @@ const ROADMAP: { icon: LucideIcon; title: string; body: string }[] = [
   {
     icon: Send,
     title: "Making Tax Digital submissions",
-    body: "Send your quarterly updates and final declaration to HMRC straight from your records, once HMRC recognises Ledgeraa. Standard and Unlimited.",
+    body: "Ledgeraa is not HMRC recognised yet, so it can't send anything to HMRC today. Once HMRC recognises Ledgeraa, you'll be able to send your quarterly updates and final declaration from your records. Standard and Unlimited.",
   },
   {
     icon: Landmark,

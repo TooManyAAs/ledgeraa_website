@@ -6,7 +6,7 @@ export function FreeInvoiceAppPage() {
       path="/free-invoice-app"
       eyebrow="Free invoicing"
       title="A free invoice app for UK sole traders"
-      lede="Send as many professional PDF invoices as you like, free, and see at a glance who has paid. Your records stay in one place, ready for when Ledgeraa’s MTD submissions arrive."
+      lede="Send as many professional PDF invoices as you like, free, and see at a glance who has paid. Your records stay in one place. Ledgeraa is not HMRC recognised yet, and MTD submissions are coming soon on paid plans."
       ctaHeading="Send your first invoice in minutes."
       ctaBody="No card, no trial timer. Free is free, forever."
       related={[

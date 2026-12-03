@@ -70,7 +70,7 @@ export const PLANS: readonly MarketingPlan[] = [
       "Contacts, added for you as you invoice",
       "Export your data at any time",
     ],
-    note: "Free has one invoice template, and invoices carry a small Ledgeraa watermark. Not on Free: your own logo, receipt scanning, imports and recurring records, adding contributions, VAT details, custom record numbers, MTD submissions.",
+    note: "Free has one invoice template, and invoices carry a small Ledgeraa watermark. Not on Free: your own logo, receipt scanning, imports and recurring records, adding contributions, VAT details, custom record numbers, MTD submissions (coming soon).",
     ctaLabel: "Start free",
   },
   {

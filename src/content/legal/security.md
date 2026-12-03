@@ -44,7 +44,7 @@ The Ledgeraa Service holds users' tax identifiers, financial records and a conne
 
 (c) Receipt images are read by Microsoft Azure AI Document Intelligence in its UK South (London) region. The Service deletes the extracted information from Azure as soon as it has read it, and Microsoft deletes the images within 24 hours.
 
-(d) The full list of our providers is published at ledgeraa.com/subprocessors.
+(d) The full list of our providers is published at ledgeraa.com/sub-processors.
 
 2.6 **Backups and deletion.**
 
@@ -146,12 +146,4 @@ The Ledgeraa Service holds users' tax identifiers, financial records and a conne
 
 ## security.txt
 
-*Publication note: publish the following file at* `https://www.ledgeraa.com/.well-known/security.txt`*. Renew the Expires date before it passes.*
-
-```
-Contact: mailto:privacy@ledgeraa.com
-Expires: 2027-10-01T23:59:59Z
-Preferred-Languages: en
-Canonical: https://www.ledgeraa.com/.well-known/security.txt
-Policy: https://www.ledgeraa.com/security
-```
+Our security.txt file is published at [/.well-known/security.txt](/.well-known/security.txt).

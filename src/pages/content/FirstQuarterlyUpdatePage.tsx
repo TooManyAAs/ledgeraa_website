@@ -65,10 +65,11 @@ export function FirstQuarterlyUpdatePage() {
 
       <h2>Doing it in Ledgeraa</h2>
       <p>
-        MTD submissions in Ledgeraa are coming soon. Ledgeraa is pending
-        inclusion on HMRC's list of recognised MTD software, and can't send
-        updates to HMRC until that's complete. Until then, you can keep your
-        records in Ledgeraa ready for when it is. Full step-by-step guidance is
+        MTD submissions in Ledgeraa are coming soon. Ledgeraa is not HMRC
+        recognised yet. It's pending inclusion on HMRC's list of recognised MTD
+        software, and can't send updates to HMRC until that's complete. Until
+        then, you can still use Ledgeraa for all your bookkeeping needs, and
+        we'll notify you as soon as we enable MTD. Full step-by-step guidance is
         on{" "}
         <a href={GOV.stepByStep}>GOV.UK</a>.
       </p>

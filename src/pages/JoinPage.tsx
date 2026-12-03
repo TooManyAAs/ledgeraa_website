@@ -1,5 +1,5 @@
 import { ArrowRight, Check } from "lucide-react";
-import { Nav, Footer } from "@ds/patterns";
+import { Nav, Footer, RecognitionNotice } from "@ds/patterns";
 import {
   Container,
   Section,
@@ -33,7 +33,7 @@ export function JoinPage() {
               </Heading>
               <Lede className="mt-6" align="center">
                 Create your free account and send your first invoice in minutes.
-                We'll handle the tax bit, and you get on with the work you're
+                We'll keep your records tidy, and you get on with the work you're
                 actually here to do.
               </Lede>
 
@@ -54,6 +54,8 @@ export function JoinPage() {
                   </li>
                 ))}
               </ul>
+
+              <RecognitionNotice className="mx-auto mt-8 max-w-[26rem]" />
 
               <div className="mt-10 flex flex-col items-center gap-4">
                 <Button
