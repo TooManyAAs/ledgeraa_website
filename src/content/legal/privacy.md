@@ -1,4 +1,4 @@
-**Version 1.1 · Effective 9 November 2026**
+**Version 1.2 · Effective 6 December 2026**
 
 This Privacy Policy explains how Ledgeraa LTD (**"Ledgeraa"**, **"we"**, **"us"** or **"our"**) collects and uses personal data. It covers the Ledgeraa website at ledgeraa.com and the Ledgeraa application (together, the **"Service"**), and sets out your rights under data protection law. In this Privacy Policy:
 
@@ -227,7 +227,7 @@ Where we have no contract with such an individual, we rely on our legitimate int
 
 (d) restrict the processing of your personal data;
 
-(e) object to processing based on legitimate interests, and to direct marketing;
+(e) object to processing based on legitimate interests or recognised legitimate interests, and to direct marketing;
 
 (f) receive your personal data in a portable format (data portability); and
 
@@ -243,7 +243,7 @@ Where we have no contract with such an individual, we rely on our legitimate int
 
 (c) We shall carry out reasonable and proportionate searches.
 
-10.4 **Your right to object.** You may object at any time to our processing of your personal data on the basis of legitimate interests. If you do, we shall stop that processing unless we have compelling legitimate grounds to continue. You may object to direct marketing at any time, without giving a reason.
+10.4 **Your right to object.** You may object at any time to our processing of your personal data on the basis of legitimate interests or recognised legitimate interests. If you do, we shall stop that processing unless we have compelling legitimate grounds to continue. You may object to direct marketing at any time, without giving a reason.
 
 ## 11. Complaints
 
